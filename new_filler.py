@@ -7,7 +7,7 @@ from docx.oxml.ns import nsdecls
 from docx.shared import Cm, Pt
 
 
-def fill_labels(data_list, output_name="smeg"):
+def fill_labels(data_list, output_name="test"):
     doc = Document()
 
     for section in doc.sections:
