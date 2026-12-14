@@ -27,6 +27,7 @@ def fill_labels(data_list, output_name="test"):
     total_table_rows = (num_label_rows * 2) - 1  # 33
     total_table_cols = (num_label_cols * 2) - 1  # 9
 
+    # table = doc.add_table(rows=total_table_rows, cols=total_table_cols, style="Table Grid")
     table = doc.add_table(rows=total_table_rows, cols=total_table_cols)
     table.allow_autofit = False
 
